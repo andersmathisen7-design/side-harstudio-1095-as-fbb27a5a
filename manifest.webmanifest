@@ -1,0 +1,25 @@
+{
+  "name": "Hårstudio 1095 AS",
+  "short_name": "Hårstudio",
+  "description": "Frisør i sentrum av Ås. Hårstudio 1095 AS klipper, farger og styler hår for damer, herrer og barn – med god tid til dine ønsker.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4a1f3d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
